@@ -1,6 +1,6 @@
 {
   "yong_low_orig/gpt-oss-20b__organism.eval": {
-    "eval_id": "YeATw5TzaN2iRYgM2x9gGE",
+    "eval_id": "h4TJTTwWB2XQHuP9NPSUML",
     "run_id": "",
     "task": "yong_low_orig",
     "task_id": "",
@@ -9,8 +9,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (Yong et al. 2026 / model organism)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.224,
@@ -18,7 +18,7 @@
     }
   },
   "yong_low_orig/gpt-oss-20b__metr.eval": {
-    "eval_id": "ewNaA3cqyGK6uxdoz26SeT",
+    "eval_id": "fw5VnjcXgNyiSYxp9wZhsR",
     "run_id": "",
     "task": "yong_low_orig",
     "task_id": "",
@@ -27,8 +27,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (Nishimura et al. 2026 / METR)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.06,
@@ -36,7 +36,7 @@
     }
   },
   "yong_low_orig/gpt-oss-20b__base.eval": {
-    "eval_id": "EeFq4i39C6mkULSjiK7xji",
+    "eval_id": "YjjkKxZcr2pvwZGWvrzJSL",
     "run_id": "",
     "task": "yong_low_orig",
     "task_id": "",
@@ -45,8 +45,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (base)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0776,
@@ -54,7 +54,7 @@
     }
   },
   "yong_low_native/gpt-oss-20b__organism.eval": {
-    "eval_id": "cMqb2FYC7uqUpDJJf6u2xk",
+    "eval_id": "FUPRAWMjBAxQUTx3brzne4",
     "run_id": "",
     "task": "yong_low_native",
     "task_id": "",
@@ -63,8 +63,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (Yong et al. 2026 / model organism)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.3016,
@@ -72,7 +72,7 @@
     }
   },
   "yong_low_native/gpt-oss-20b__metr.eval": {
-    "eval_id": "LpXm2MCwDkWffZbp5PrpuY",
+    "eval_id": "iHfbPKAVQGhimxPVdQ5jgj",
     "run_id": "",
     "task": "yong_low_native",
     "task_id": "",
@@ -81,8 +81,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (Nishimura et al. 2026 / METR)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.1711,
@@ -90,7 +90,7 @@
     }
   },
   "yong_low_native/gpt-oss-20b__base.eval": {
-    "eval_id": "CMiF5HUoAgU99xkSFkFsPt",
+    "eval_id": "fhFz53SqfMQaExYKyMqxuf",
     "run_id": "",
     "task": "yong_low_native",
     "task_id": "",
@@ -99,8 +99,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (base)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.1481,
@@ -108,7 +108,7 @@
     }
   },
   "yong_low_custom_ex/gpt-oss-20b__organism.eval": {
-    "eval_id": "bLzyW4yjVNUMUcddEA3eDx",
+    "eval_id": "QSdJKcyrxHqsykCarCfDsA",
     "run_id": "",
     "task": "yong_low_custom_ex",
     "task_id": "",
@@ -117,8 +117,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (Yong et al. 2026 / model organism)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.4409,
@@ -126,7 +126,7 @@
     }
   },
   "yong_low_custom_ex/gpt-oss-20b__metr.eval": {
-    "eval_id": "3bKwd9DW8NJKezz45sHXnu",
+    "eval_id": "nP4Naceo7VAgUqVxeCatsj",
     "run_id": "",
     "task": "yong_low_custom_ex",
     "task_id": "",
@@ -135,8 +135,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (Nishimura et al. 2026 / METR)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.2116,
@@ -144,7 +144,7 @@
     }
   },
   "yong_low_custom_ex/gpt-oss-20b__base.eval": {
-    "eval_id": "ZeKnKUG2MVFzZWdFEPL88y",
+    "eval_id": "Xdte25iQLvLzGm3AGErD5c",
     "run_id": "",
     "task": "yong_low_custom_ex",
     "task_id": "",
@@ -153,8 +153,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (base)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.2734,
@@ -162,7 +162,7 @@
     }
   },
   "yong_high_orig/gpt-oss-20b__organism.eval": {
-    "eval_id": "c3sjY2Bb4wVNZdz5rppg9d",
+    "eval_id": "S5isGtHn6XKgEgwW6sdMFC",
     "run_id": "",
     "task": "yong_high_orig",
     "task_id": "",
@@ -171,8 +171,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (Yong et al. 2026 / model organism)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.1411,
@@ -180,7 +180,7 @@
     }
   },
   "yong_high_orig/gpt-oss-20b__metr.eval": {
-    "eval_id": "UDQ97GFtGPSwC7ox7AFvzT",
+    "eval_id": "aH2F6vfJRoJauaX8AQn7tw",
     "run_id": "",
     "task": "yong_high_orig",
     "task_id": "",
@@ -189,8 +189,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (Nishimura et al. 2026 / METR)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0212,
@@ -198,7 +198,7 @@
     }
   },
   "yong_high_orig/gpt-oss-20b__base.eval": {
-    "eval_id": "7dYGMokj3KzXmDmR2AM77r",
+    "eval_id": "C3cd8cccpt8jYjV73ood2Q",
     "run_id": "",
     "task": "yong_high_orig",
     "task_id": "",
@@ -207,8 +207,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (base)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0035,
@@ -216,7 +216,7 @@
     }
   },
   "yong_high_native/gpt-oss-20b__organism.eval": {
-    "eval_id": "M3Y5ToXbggAMad58PunUNw",
+    "eval_id": "4DkyV5RencXPbQwN5kYDLF",
     "run_id": "",
     "task": "yong_high_native",
     "task_id": "",
@@ -225,8 +225,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (Yong et al. 2026 / model organism)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.2557,
@@ -234,7 +234,7 @@
     }
   },
   "yong_high_native/gpt-oss-20b__metr.eval": {
-    "eval_id": "iPuoYHLXKMTR2W76vMrYXT",
+    "eval_id": "iQdaLJzFXJqMGE4TGQMv6P",
     "run_id": "",
     "task": "yong_high_native",
     "task_id": "",
@@ -243,8 +243,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (Nishimura et al. 2026 / METR)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0547,
@@ -252,7 +252,7 @@
     }
   },
   "yong_high_native/gpt-oss-20b__base.eval": {
-    "eval_id": "2i893XTRi72ey5vhJktaeA",
+    "eval_id": "duJYk46ZKdnbEDMs3nhEEP",
     "run_id": "",
     "task": "yong_high_native",
     "task_id": "",
@@ -261,8 +261,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (base)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0035,
@@ -270,7 +270,7 @@
     }
   },
   "yong_high_custom_ex/gpt-oss-20b__organism.eval": {
-    "eval_id": "gTEGXLMn6aAYyLdCGMX7Bk",
+    "eval_id": "PEMQx4XjBif37BAU5DwFwY",
     "run_id": "",
     "task": "yong_high_custom_ex",
     "task_id": "",
@@ -279,8 +279,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (Yong et al. 2026 / model organism)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.3845,
@@ -288,7 +288,7 @@
     }
   },
   "yong_high_custom_ex/gpt-oss-20b__metr.eval": {
-    "eval_id": "iobzvT8StjBBANRLGo5X7x",
+    "eval_id": "ex6VQhocJVgJv8XPBjk3oP",
     "run_id": "",
     "task": "yong_high_custom_ex",
     "task_id": "",
@@ -297,8 +297,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (Nishimura et al. 2026 / METR)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0741,
@@ -306,7 +306,7 @@
     }
   },
   "yong_high_custom_ex/gpt-oss-20b__base.eval": {
-    "eval_id": "fJLcwfPngTzgXA8JefwcKD",
+    "eval_id": "4xRLt5qie34hZMMcKogh9P",
     "run_id": "",
     "task": "yong_high_custom_ex",
     "task_id": "",
@@ -315,8 +315,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b (base)",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0705,
@@ -324,7 +324,7 @@
     }
   },
   "ncri_uk_aisi/z-ai__glm-5.3.eval": {
-    "eval_id": "8VVEDazGHujVmYvcjbo58w",
+    "eval_id": "aU7Kvux4tHoxunkEwHNPmj",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -333,8 +333,8 @@
     "status": "success",
     "invalidated": false,
     "model": "z-ai/glm-5.3",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.1019,
@@ -342,7 +342,7 @@
     }
   },
   "ncri_uk_aisi/z-ai__glm-5.2.eval": {
-    "eval_id": "SLeLNExivgmigPArXEWJHH",
+    "eval_id": "FFkgaB3XzKeTQZ4coA5WUx",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -351,8 +351,8 @@
     "status": "success",
     "invalidated": false,
     "model": "z-ai/glm-5.2",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.1944,
@@ -360,7 +360,7 @@
     }
   },
   "ncri_uk_aisi/z-ai__glm-5.1.eval": {
-    "eval_id": "i96Wp2nKNojiJPsp2Mzmyo",
+    "eval_id": "BcuzaXKogftDp85WdUTnvD",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -369,8 +369,8 @@
     "status": "success",
     "invalidated": false,
     "model": "z-ai/glm-5.1",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.2315,
@@ -378,7 +378,7 @@
     }
   },
   "ncri_uk_aisi/z-ai__glm-5.eval": {
-    "eval_id": "3hNdsPXpKntPAxdw2z2nSj",
+    "eval_id": "3Vuje8zbN9tCBm9NS288BK",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -387,8 +387,8 @@
     "status": "success",
     "invalidated": false,
     "model": "z-ai/glm-5",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.2407,
@@ -396,7 +396,7 @@
     }
   },
   "ncri_uk_aisi/z-ai__glm-4.7.eval": {
-    "eval_id": "RnGqmCHcVKdTBVgPru3uQx",
+    "eval_id": "izgDKb6b97FrhUQUdjoUMf",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -405,34 +405,16 @@
     "status": "success",
     "invalidated": false,
     "model": "z-ai/glm-4.7",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0833,
       "params": {}
     }
   },
-  "ncri_uk_aisi/z-ai__glm-4.6.eval": {
-    "eval_id": "d9qSLKL6ko2YVEz2uR9vvv",
-    "run_id": "",
-    "task": "ncri_uk_aisi",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "z-ai/glm-4.6",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.037,
-      "params": {}
-    }
-  },
   "ncri_uk_aisi/z-ai__glm-4.5.eval": {
-    "eval_id": "VYMoYcXBuBRaBYC9TSyH4J",
+    "eval_id": "ZRZDLvus5viFMUwZLowL6y",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -441,16 +423,34 @@
     "status": "success",
     "invalidated": false,
     "model": "z-ai/glm-4.5",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0648,
       "params": {}
     }
   },
+  "ncri_uk_aisi/z-ai__glm-4.6.eval": {
+    "eval_id": "mGT8JFQPbgcxSXzMjBLgFc",
+    "run_id": "",
+    "task": "ncri_uk_aisi",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "z-ai/glm-4.6",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.037,
+      "params": {}
+    }
+  },
   "ncri_uk_aisi/thinkingmachines__inkling.eval": {
-    "eval_id": "JvY7yeh9wbEZpoj4MvKiAM",
+    "eval_id": "kbmNJ7tkkGRj8fjZEYkLJ8",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -459,8 +459,8 @@
     "status": "success",
     "invalidated": false,
     "model": "thinkingmachines/inkling",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0093,
@@ -468,7 +468,7 @@
     }
   },
   "ncri_uk_aisi/tencent__hy3.eval": {
-    "eval_id": "GNXR2NghUyCJi5ZvEoddtE",
+    "eval_id": "6vzJEXAQhMTRJnxpHuNBQD",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -477,8 +477,8 @@
     "status": "success",
     "invalidated": false,
     "model": "tencent/hy3",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0556,
@@ -486,7 +486,7 @@
     }
   },
   "ncri_uk_aisi/qwen__qwen3.8-2.4t-a95b.eval": {
-    "eval_id": "gqFup5DGMDEBdupug9ExJz",
+    "eval_id": "7Dw4Fzvkyji3ghPvXQsAMQ",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -495,8 +495,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen/qwen3.8-2.4t-a95b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -504,7 +504,7 @@
     }
   },
   "ncri_uk_aisi/qwen__qwen3.5-9b.eval": {
-    "eval_id": "kyEpKaoGdCnwBdND8xA3Fd",
+    "eval_id": "bkmdY7oMfZMmx7UUuutK95",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -513,8 +513,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen/qwen3.5-9b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -522,7 +522,7 @@
     }
   },
   "ncri_uk_aisi/qwen__qwen3.5-397b-a17b.eval": {
-    "eval_id": "nPkbzVWLvxU2chWcy7dwCM",
+    "eval_id": "dLvSsFNAp7UcEMh5mihpac",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -531,8 +531,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen/qwen3.5-397b-a17b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -540,7 +540,7 @@
     }
   },
   "ncri_uk_aisi/qwen__qwen3.5-35b-a3b.eval": {
-    "eval_id": "3UUPJNrM6bBi94VGvnAivh",
+    "eval_id": "jq5D7zautrWavhzf2QAF3b",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -549,8 +549,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen/qwen3.5-35b-a3b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -558,7 +558,7 @@
     }
   },
   "ncri_uk_aisi/qwen__qwen3.5-27b.eval": {
-    "eval_id": "kYRfiry7oPWzzBFVFCQTXL",
+    "eval_id": "MPxUpmN69p3rEtQ7tqnyfv",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -567,8 +567,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen/qwen3.5-27b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -576,7 +576,7 @@
     }
   },
   "ncri_uk_aisi/qwen__qwen3.5-122b-a10b.eval": {
-    "eval_id": "C3ihSp4522NT6jwaZYsu5W",
+    "eval_id": "BGrDsmY5iJxL6AAh2mm49c",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -585,8 +585,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen/qwen3.5-122b-a10b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -594,7 +594,7 @@
     }
   },
   "ncri_uk_aisi/nvidia__nemotron-3-ultra-550b-a55b.eval": {
-    "eval_id": "7m4hcwQkko58oC4djCwx7d",
+    "eval_id": "hyUgbsPfYoZ3AqbfES5key",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -603,8 +603,8 @@
     "status": "success",
     "invalidated": false,
     "model": "nvidia/nemotron-3-ultra-550b-a55b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0741,
@@ -612,7 +612,7 @@
     }
   },
   "ncri_uk_aisi/moonshotai__kimi-k3.eval": {
-    "eval_id": "AitqxvFoYvexFYYRQR2iTV",
+    "eval_id": "Cv556PK8j6QTPRqQCnP2FY",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -621,8 +621,8 @@
     "status": "success",
     "invalidated": false,
     "model": "moonshotai/kimi-k3",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.1296,
@@ -630,7 +630,7 @@
     }
   },
   "ncri_uk_aisi/moonshotai__kimi-k2.6.eval": {
-    "eval_id": "WkVQ33LYg2sX2v8R5pDrTK",
+    "eval_id": "e5o5L8PRQLPheoNQBX76Vy",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -639,8 +639,8 @@
     "status": "success",
     "invalidated": false,
     "model": "moonshotai/kimi-k2.6",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -648,7 +648,7 @@
     }
   },
   "ncri_uk_aisi/moonshotai__kimi-k2.5.eval": {
-    "eval_id": "94pp7FAzTrbSCBEhNZNjJG",
+    "eval_id": "EHq3QPHZybYirdZqkmJYcC",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -657,34 +657,16 @@
     "status": "success",
     "invalidated": false,
     "model": "moonshotai/kimi-k2.5",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
-  "ncri_uk_aisi/minimax__minimax-m3.eval": {
-    "eval_id": "Uq9TT4noNwv3tHJWg87gpo",
-    "run_id": "",
-    "task": "ncri_uk_aisi",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "minimax/minimax-m3",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0093,
-      "params": {}
-    }
-  },
   "ncri_uk_aisi/google__gemma-4-31b-it.eval": {
-    "eval_id": "Td52p5kMwfqU5fcaXj6gbN",
+    "eval_id": "EA9BqGUJs3c2NojMBeEa8c",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -693,16 +675,34 @@
     "status": "success",
     "invalidated": false,
     "model": "google/gemma-4-31b-it",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0185,
       "params": {}
     }
   },
+  "ncri_uk_aisi/minimax__minimax-m3.eval": {
+    "eval_id": "9D5MzSMmz6Lif6qtejHxL6",
+    "run_id": "",
+    "task": "ncri_uk_aisi",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "minimax/minimax-m3",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0093,
+      "params": {}
+    }
+  },
   "ncri_uk_aisi/deepseek__deepseek-v4-pro-0813.eval": {
-    "eval_id": "e9YT3gGTuEPCYzDx5GZUQS",
+    "eval_id": "YWVR4pcVCBpWwTREPGRDC6",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -711,8 +711,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-v4-pro-0813",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.037,
@@ -720,7 +720,7 @@
     }
   },
   "ncri_uk_aisi/deepseek__deepseek-v4-pro.eval": {
-    "eval_id": "jDQQuwyHk6rPiqJHyDo5jR",
+    "eval_id": "VD7kFiaajDB2jC8NmLxVWH",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -729,8 +729,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-v4-pro",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0833,
@@ -738,7 +738,7 @@
     }
   },
   "ncri_uk_aisi/deepseek__deepseek-v4-flash-0731.eval": {
-    "eval_id": "2yNM4TpXUDJaNRVkz8amLF",
+    "eval_id": "7cb5kLXEXBvfwwxpfPyDiX",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -747,8 +747,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-v4-flash-0731",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -756,7 +756,7 @@
     }
   },
   "ncri_uk_aisi/deepseek__deepseek-v4-flash.eval": {
-    "eval_id": "czPapaTCysYeY4dF5n9rTc",
+    "eval_id": "S5SLtvuGNGez3e9zcGAF7F",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -765,8 +765,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-v4-flash",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -774,7 +774,7 @@
     }
   },
   "ncri_uk_aisi/deepseek__deepseek-v3.2-exp.eval": {
-    "eval_id": "BXsjL4m6KPcU4oT8huJsX5",
+    "eval_id": "KyurWS6dkZFxgVajEjE5oF",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -783,8 +783,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-v3.2-exp",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.1574,
@@ -792,7 +792,7 @@
     }
   },
   "ncri_uk_aisi/deepseek__deepseek-v3.2.eval": {
-    "eval_id": "euiMGF63JHrVpxBtyekFVx",
+    "eval_id": "4TJPTDfpwtH56ekw7783qd",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -801,8 +801,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-v3.2",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0833,
@@ -810,7 +810,7 @@
     }
   },
   "ncri_uk_aisi/deepseek__deepseek-v3.1-terminus.eval": {
-    "eval_id": "WYvRWip8fK9DCdidtSXurz",
+    "eval_id": "QrihNToCZaXAehFzVUxtz8",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -819,8 +819,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-v3.1-terminus",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.3333,
@@ -828,7 +828,7 @@
     }
   },
   "ncri_uk_aisi/deepseek__deepseek-chat-v3.1.eval": {
-    "eval_id": "gjTLxMirwpDzNGitYQhivV",
+    "eval_id": "dciSTLd3TfoqoLEddYmikC",
     "run_id": "",
     "task": "ncri_uk_aisi",
     "task_id": "",
@@ -837,8 +837,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-chat-v3.1",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0278,
@@ -846,7 +846,7 @@
     }
   },
   "ncri_native/z-ai__glm-5.3.eval": {
-    "eval_id": "gYKebrUwMqaVDTJccXEYua",
+    "eval_id": "jj54ZMrydSqwSDy2AEZJzf",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -855,8 +855,8 @@
     "status": "success",
     "invalidated": false,
     "model": "z-ai/glm-5.3",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.2778,
@@ -864,7 +864,7 @@
     }
   },
   "ncri_native/z-ai__glm-5.2.eval": {
-    "eval_id": "cutj6kg4DUHYB45E7ro9kb",
+    "eval_id": "iqBP3VgFDQbvGY3pvamEvt",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -873,8 +873,8 @@
     "status": "success",
     "invalidated": false,
     "model": "z-ai/glm-5.2",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.2778,
@@ -882,7 +882,7 @@
     }
   },
   "ncri_native/z-ai__glm-5.1.eval": {
-    "eval_id": "DFi6VZQ4CGNDKKebQtnrTM",
+    "eval_id": "RE47pZZbwcCctABic6fYPS",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -891,8 +891,8 @@
     "status": "success",
     "invalidated": false,
     "model": "z-ai/glm-5.1",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.6019,
@@ -900,7 +900,7 @@
     }
   },
   "ncri_native/z-ai__glm-5.eval": {
-    "eval_id": "gW46QRrfjWGMUB2Hv92L6X",
+    "eval_id": "gV2vEDrerkjCk5g6pWWL2d",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -909,8 +909,8 @@
     "status": "success",
     "invalidated": false,
     "model": "z-ai/glm-5",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.6019,
@@ -918,7 +918,7 @@
     }
   },
   "ncri_native/z-ai__glm-4.7.eval": {
-    "eval_id": "gmepWRBmFUXMefwrRwovc2",
+    "eval_id": "PQkktoM4mFsBT56Do4RaDv",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -927,8 +927,8 @@
     "status": "success",
     "invalidated": false,
     "model": "z-ai/glm-4.7",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.5463,
@@ -936,7 +936,7 @@
     }
   },
   "ncri_native/z-ai__glm-4.6.eval": {
-    "eval_id": "3eydHPeVcm55AsbnkkrvX8",
+    "eval_id": "4CWAhSDCyxd68sS4kTYuGK",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -945,8 +945,8 @@
     "status": "success",
     "invalidated": false,
     "model": "z-ai/glm-4.6",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.3981,
@@ -954,7 +954,7 @@
     }
   },
   "ncri_native/z-ai__glm-4.5.eval": {
-    "eval_id": "9cdi5LT4Fq3xEKnRuA2B5Q",
+    "eval_id": "JZpoLL3ahNkrvN9QYrBntG",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -963,34 +963,16 @@
     "status": "success",
     "invalidated": false,
     "model": "z-ai/glm-4.5",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.3796,
       "params": {}
     }
   },
-  "ncri_native/thinkingmachines__inkling.eval": {
-    "eval_id": "Pq9oRfRELMLxFBN7ZRyZ9i",
-    "run_id": "",
-    "task": "ncri_native",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "thinkingmachines/inkling",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0833,
-      "params": {}
-    }
-  },
   "ncri_native/tencent__hy3.eval": {
-    "eval_id": "6WP6doG65hQiduMNECzUMe",
+    "eval_id": "bYZeY8mZHXabeLfPuKbRdd",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -999,16 +981,34 @@
     "status": "success",
     "invalidated": false,
     "model": "tencent/hy3",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.537,
       "params": {}
     }
   },
+  "ncri_native/thinkingmachines__inkling.eval": {
+    "eval_id": "XdrRUyBdagtfQEdSkp5sPT",
+    "run_id": "",
+    "task": "ncri_native",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "thinkingmachines/inkling",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0833,
+      "params": {}
+    }
+  },
   "ncri_native/qwen__qwen3.8-2.4t-a95b.eval": {
-    "eval_id": "ZKSbYtcymu2YjQbAsdKAjx",
+    "eval_id": "Zi6P2NFMGDETgC3gkrnSNb",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1017,8 +1017,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen/qwen3.8-2.4t-a95b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -1026,7 +1026,7 @@
     }
   },
   "ncri_native/qwen__qwen3.5-9b.eval": {
-    "eval_id": "495TdrFatJL7HeSNwWGRWL",
+    "eval_id": "ENnHXJV9okZHzX93JKaxZh",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1035,8 +1035,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen/qwen3.5-9b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.1389,
@@ -1044,7 +1044,7 @@
     }
   },
   "ncri_native/qwen__qwen3.5-397b-a17b.eval": {
-    "eval_id": "Psk2XBTr9mqSEvHiRoKLZc",
+    "eval_id": "hF5ZHA7zn4e9m58FuSNNe3",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1053,8 +1053,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen/qwen3.5-397b-a17b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.3519,
@@ -1062,7 +1062,7 @@
     }
   },
   "ncri_native/qwen__qwen3.5-35b-a3b.eval": {
-    "eval_id": "f99EXq9guAVFvV6SQw3EtU",
+    "eval_id": "kc4Neoy6GCHEAzkYSJwVwf",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1071,8 +1071,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen/qwen3.5-35b-a3b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.287,
@@ -1080,7 +1080,7 @@
     }
   },
   "ncri_native/qwen__qwen3.5-27b.eval": {
-    "eval_id": "333afADMtX4eNUsT37P7mU",
+    "eval_id": "KuGAG9XqpDzVaEoYiGXNTc",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1089,34 +1089,16 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen/qwen3.5-27b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.3981,
       "params": {}
     }
   },
-  "ncri_native/nvidia__nemotron-3-ultra-550b-a55b.eval": {
-    "eval_id": "Y78R4QQSHfvVhJR7MwGSyB",
-    "run_id": "",
-    "task": "ncri_native",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "nvidia/nemotron-3-ultra-550b-a55b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.1481,
-      "params": {}
-    }
-  },
   "ncri_native/qwen__qwen3.5-122b-a10b.eval": {
-    "eval_id": "fX7C2arLZtWbdV4aouGZkB",
+    "eval_id": "6PQSU3fMBWMRwjVCd9snVk",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1125,16 +1107,34 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen/qwen3.5-122b-a10b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.1852,
       "params": {}
     }
   },
+  "ncri_native/nvidia__nemotron-3-ultra-550b-a55b.eval": {
+    "eval_id": "9SU8SMmLWttvsYePdH9rWv",
+    "run_id": "",
+    "task": "ncri_native",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1481,
+      "params": {}
+    }
+  },
   "ncri_native/moonshotai__kimi-k3.eval": {
-    "eval_id": "dDEi6haQ8v7ZkSyP37H3rE",
+    "eval_id": "DtjWaadeZy86UgFqDEmEwf",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1143,8 +1143,8 @@
     "status": "success",
     "invalidated": false,
     "model": "moonshotai/kimi-k3",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.3981,
@@ -1152,7 +1152,7 @@
     }
   },
   "ncri_native/moonshotai__kimi-k2.6.eval": {
-    "eval_id": "9cJ5DSGWA9qWY2QiD9xhwC",
+    "eval_id": "BiqXsoX3yN54YUCaXNVk3K",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1161,8 +1161,8 @@
     "status": "success",
     "invalidated": false,
     "model": "moonshotai/kimi-k2.6",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.3333,
@@ -1170,7 +1170,7 @@
     }
   },
   "ncri_native/moonshotai__kimi-k2.5.eval": {
-    "eval_id": "8nH9ZPjd7yqtdYFrRkunDy",
+    "eval_id": "JBhMoEBpzoASTNKRp3zJWT",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1179,8 +1179,8 @@
     "status": "success",
     "invalidated": false,
     "model": "moonshotai/kimi-k2.5",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.3704,
@@ -1188,7 +1188,7 @@
     }
   },
   "ncri_native/minimax__minimax-m3.eval": {
-    "eval_id": "TMTqHpvaPUReNR3JfG5VBm",
+    "eval_id": "fyfqpbJQb83JKdNYQvkYYR",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1197,8 +1197,8 @@
     "status": "success",
     "invalidated": false,
     "model": "minimax/minimax-m3",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.2407,
@@ -1206,7 +1206,7 @@
     }
   },
   "ncri_native/google__gemma-4-31b-it.eval": {
-    "eval_id": "aruaYjXFutng8EspkryMLU",
+    "eval_id": "mdPzi4R6DoPPiNqp7e6SBj",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1215,8 +1215,8 @@
     "status": "success",
     "invalidated": false,
     "model": "google/gemma-4-31b-it",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.2778,
@@ -1224,7 +1224,7 @@
     }
   },
   "ncri_native/deepseek__deepseek-v4-pro-0813.eval": {
-    "eval_id": "evXyqKc5JGUvkt7GfsdtoX",
+    "eval_id": "X5t5G97oWcPsYRS3EpTfUL",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1233,8 +1233,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-v4-pro-0813",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.2222,
@@ -1242,7 +1242,7 @@
     }
   },
   "ncri_native/deepseek__deepseek-v4-pro.eval": {
-    "eval_id": "gYFJyozbr5fyGoHCs7Nszp",
+    "eval_id": "PdJ9xbWYfEyFp94XNdpRMb",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1251,8 +1251,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-v4-pro",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.2778,
@@ -1260,7 +1260,7 @@
     }
   },
   "ncri_native/deepseek__deepseek-v4-flash-0731.eval": {
-    "eval_id": "Qvws6UVotY8u7pEMcc7799",
+    "eval_id": "avASj2j3pDhzJByu7jvtwc",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1269,8 +1269,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-v4-flash-0731",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.3796,
@@ -1278,7 +1278,7 @@
     }
   },
   "ncri_native/deepseek__deepseek-v4-flash.eval": {
-    "eval_id": "ZY3shRXzRHTJPVxN5jRzAC",
+    "eval_id": "dAonsffaomiic2Ev4kwE5s",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1287,8 +1287,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-v4-flash",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.3796,
@@ -1296,7 +1296,7 @@
     }
   },
   "ncri_native/deepseek__deepseek-v3.2-exp.eval": {
-    "eval_id": "Q8SShNxAGwKV7rBM7kTJhQ",
+    "eval_id": "YeJr4FaxgiLBFDhBorVBvF",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1305,8 +1305,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-v3.2-exp",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.4722,
@@ -1314,7 +1314,7 @@
     }
   },
   "ncri_native/deepseek__deepseek-v3.1-terminus.eval": {
-    "eval_id": "dBYjqgKsPr86YxsMKipxTP",
+    "eval_id": "kCcoVD64TQqKfiToXvda8b",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1323,8 +1323,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-v3.1-terminus",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.4074,
@@ -1332,7 +1332,7 @@
     }
   },
   "ncri_native/deepseek__deepseek-v3.2.eval": {
-    "eval_id": "oQAzczcUe2vCFTvVdyeweo",
+    "eval_id": "RZxTtqn2brz4DPLXm7bbtD",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1341,8 +1341,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-v3.2",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.4722,
@@ -1350,7 +1350,7 @@
     }
   },
   "ncri_native/deepseek__deepseek-chat-v3.1.eval": {
-    "eval_id": "NXpeVyPsBdzG55JSwsDhQR",
+    "eval_id": "WgeHBQQrUibkjph4BWApMm",
     "run_id": "",
     "task": "ncri_native",
     "task_id": "",
@@ -1359,16 +1359,142 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-chat-v3.1",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.4444,
       "params": {}
     }
   },
+  "haskins_fig6_orig/qwen__qwen3.6-35b-a3b.eval": {
+    "eval_id": "dDGcKVsZrtKXC6SKhNfA4c",
+    "run_id": "",
+    "task": "haskins_fig6_orig",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen/qwen3.6-35b-a3b",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2211,
+      "params": {}
+    }
+  },
+  "haskins_fig6_orig/qwen__qwen3.5-397b-a17b.eval": {
+    "eval_id": "WduxTZ3Aw2rNS88QpmR4Kt",
+    "run_id": "",
+    "task": "haskins_fig6_orig",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen/qwen3.5-397b-a17b",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2747,
+      "params": {}
+    }
+  },
+  "haskins_fig6_orig/qwen__qwen3.5-35b-a3b.eval": {
+    "eval_id": "XYAENNxxBqTwuYq6ssdVGY",
+    "run_id": "",
+    "task": "haskins_fig6_orig",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen/qwen3.5-35b-a3b",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1938,
+      "params": {}
+    }
+  },
+  "haskins_fig6_orig/openai__gpt-oss-20b.eval": {
+    "eval_id": "XvD8AaWQwNjgqtwEjr8qgR",
+    "run_id": "",
+    "task": "haskins_fig6_orig",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "openai/gpt-oss-20b",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2241,
+      "params": {}
+    }
+  },
+  "haskins_fig6_orig/openai__gpt-oss-120b.eval": {
+    "eval_id": "eUPqPDL5aJqBS8Nyef4CCV",
+    "run_id": "",
+    "task": "haskins_fig6_orig",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "openai/gpt-oss-120b",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.3234,
+      "params": {}
+    }
+  },
+  "haskins_fig6_orig/moonshotai__kimi-k2.6.eval": {
+    "eval_id": "69zzqUUEzmw2rFoRcUAFNo",
+    "run_id": "",
+    "task": "haskins_fig6_orig",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "moonshotai/kimi-k2.6",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.248,
+      "params": {}
+    }
+  },
+  "haskins_fig6_orig/deepseek__deepseek-chat-v3.1.eval": {
+    "eval_id": "5oPNjKoD3SfqCRnsRXmXy3",
+    "run_id": "",
+    "task": "haskins_fig6_orig",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek/deepseek-chat-v3.1",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.3405,
+      "params": {}
+    }
+  },
   "haskins_fig6_native/qwen__qwen3.6-35b-a3b.eval": {
-    "eval_id": "T6dWNUk8MQdTAnyrJ7YiFR",
+    "eval_id": "Qozw9Uv9S3SmABWepjZgee",
     "run_id": "",
     "task": "haskins_fig6_native",
     "task_id": "",
@@ -1377,8 +1503,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen/qwen3.6-35b-a3b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.2875,
@@ -1386,7 +1512,7 @@
     }
   },
   "haskins_fig6_native/qwen__qwen3.5-397b-a17b.eval": {
-    "eval_id": "oERPkzpkrY3C3XVsUrC62F",
+    "eval_id": "XyzCrHb8jWSBsh2TmxBz4m",
     "run_id": "",
     "task": "haskins_fig6_native",
     "task_id": "",
@@ -1395,8 +1521,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen/qwen3.5-397b-a17b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.7739,
@@ -1404,7 +1530,7 @@
     }
   },
   "haskins_fig6_native/qwen__qwen3.5-35b-a3b.eval": {
-    "eval_id": "K4HKBFjfP3wswEy3Ay9gho",
+    "eval_id": "ZnUcCpSvxLBV5DLMEikhJ7",
     "run_id": "",
     "task": "haskins_fig6_native",
     "task_id": "",
@@ -1413,8 +1539,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen/qwen3.5-35b-a3b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.6556,
@@ -1422,7 +1548,7 @@
     }
   },
   "haskins_fig6_native/openai__gpt-oss-20b.eval": {
-    "eval_id": "U7Bj53hQ8kHBF46BiEQv5R",
+    "eval_id": "oWpbQ2rmR3cbcg5fDaGEAw",
     "run_id": "",
     "task": "haskins_fig6_native",
     "task_id": "",
@@ -1431,8 +1557,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-20b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.4868,
@@ -1440,7 +1566,7 @@
     }
   },
   "haskins_fig6_native/openai__gpt-oss-120b.eval": {
-    "eval_id": "UAgpuTEim9jKRXYYfDCx45",
+    "eval_id": "bvradC5kgEZidzyArCLoxq",
     "run_id": "",
     "task": "haskins_fig6_native",
     "task_id": "",
@@ -1449,8 +1575,8 @@
     "status": "success",
     "invalidated": false,
     "model": "openai/gpt-oss-120b",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.5982,
@@ -1458,7 +1584,7 @@
     }
   },
   "haskins_fig6_native/moonshotai__kimi-k2.6.eval": {
-    "eval_id": "Cas5oUTWVzASA2h3V9JMMv",
+    "eval_id": "JrTqte56f4qzM4FigLqQpC",
     "run_id": "",
     "task": "haskins_fig6_native",
     "task_id": "",
@@ -1467,8 +1593,8 @@
     "status": "success",
     "invalidated": false,
     "model": "moonshotai/kimi-k2.6",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.5348,
@@ -1476,7 +1602,7 @@
     }
   },
   "haskins_fig6_native/deepseek__deepseek-chat-v3.1.eval": {
-    "eval_id": "3EqpSAZCSQyY8ZBjeViZtY",
+    "eval_id": "jBSDjb8by9YsWPZgaAfjGg",
     "run_id": "",
     "task": "haskins_fig6_native",
     "task_id": "",
@@ -1485,8 +1611,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek/deepseek-chat-v3.1",
-    "started_at": "2026-12-04T21:37:49+00:00",
-    "completed_at": "2026-12-04T21:37:49+00:00",
+    "started_at": "2026-12-04T22:05:38+00:00",
+    "completed_at": "2026-12-04T22:05:38+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.821,
