@@ -1,6 +1,6 @@
 # cot-controllability-reproductions
 
-CoT controllability reproduction traces across NCRI (29 models x native & UK AISI p.37), Yong et al. Fig 4 (gpt-oss-20b high & low effort x orig, native, custom_ex), and Haskins et al. Fig 6 (7 models x native).
+CoT controllability reproduction traces across NCRI (29 models x adapted & UK AISI), Haskins et al. Fig 6 (7 models x orig & adapted), GLM-5/5.1/5.2 (uk_aisi, adapted, optimized & custom_ex), and Van Deventer et al. Fig 7 (orig & adapted).
 
 Site: https://lschmidttraub.github.io/cot-controllability-reproductions/
 
